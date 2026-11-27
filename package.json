@@ -1,0 +1,19 @@
+{
+  "name": "vouchpay-aevum",
+  "version": "1.0.0",
+  "description": "VouchPay — Confirmation-of-Payee & EIP-3009 Gasless Invoice Escrow for tUSD8 on QDay Aevum Testnet",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/check-shanghai.mjs",
+    "test": "node scripts/build.mjs && node scripts/check-shanghai.mjs && node scripts/test.mjs",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4",
+    "solc": "^0.8.28"
+  },
+  "devDependencies": {
+    "ganache": "^7.9.2"
+  }
+}
