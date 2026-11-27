@@ -10,10 +10,13 @@
 Built for **Aevum Builder Challenge #1** (*Tracks: Confirmation of Payee · Invoice Payments · Safety, Trust & Controls*).
 
 - **Live Interactive Web App (Direct QDay Aevum `44005` RPC):** https://oktayudha05.github.io/vouchpay-aevum/
+- **Demo Walkthrough Video (`.mp4`):** https://raw.githubusercontent.com/oktayudha05/vouchpay-aevum/main/vouchpay-demo.mp4
 - **Smart Contract Source:** [`contracts/VouchPay.sol`](./contracts/VouchPay.sol)
 - **Shanghai EVM Opcode Gatekeeper:** [`scripts/check-shanghai.mjs`](./scripts/check-shanghai.mjs)
 - **Full E2E Test Suite (`shanghai` hardfork):** [`scripts/test.mjs`](./scripts/test.mjs)
 - **QDay Aevum Deploy Script (Legacy Type-0 TX):** [`scripts/deploy.mjs`](./scripts/deploy.mjs)
+
+![VouchPay Live on QDay Aevum 44005](preview-aevum.png)
 
 ---
 
